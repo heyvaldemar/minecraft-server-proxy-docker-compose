@@ -6,7 +6,7 @@
 # CI (the Trivy scan, check-pin-freshness, the deploy job) reads the pin
 # from this line — this block is the single source of truth.
 x-images:
-  mc-proxy: &mc-proxy-image ${MINECRAFT_SERVER_IMAGE_TAG:-itzg/mc-proxy:${MINECRAFT_SERVER_IMAGE_VERSION:-2026.11.3@sha256:700fe383447d77918aca51cb04d0fdcf90846e68e68cc3448c3444577b525504}}
+  mc-proxy: &mc-proxy-image ${MINECRAFT_SERVER_IMAGE_TAG:-itzg/mc-proxy:${MINECRAFT_SERVER_IMAGE_VERSION:-2026.12.0@sha256:6df56c0442cbc1a6dc9c499ea75222b9c286cea2031771642c9548a296a03746}}
 
 services:
   minecraft-server-proxy:
