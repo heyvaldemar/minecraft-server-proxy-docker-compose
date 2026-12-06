@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.4.13] - 2026-12-06
+
 ### Changed
 
 - **`itzg/mc-proxy:2026.11.3` moved to `itzg/mc-proxy:2026.12.0`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
@@ -174,7 +178,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   requires Velocity to load Geyser/Floodgate and listen on 25565.
 - `.gitignore` entries for `.env` and the runtime server data.
 
-[Unreleased]: https://github.com/heyvaldemar/minecraft-server-proxy-docker-compose/compare/v1.4.12...HEAD
+[Unreleased]: https://github.com/heyvaldemar/minecraft-server-proxy-docker-compose/compare/v1.4.13...HEAD
+[1.4.13]: https://github.com/heyvaldemar/minecraft-server-proxy-docker-compose/compare/v1.4.12...v1.4.13
 [1.4.12]: https://github.com/heyvaldemar/minecraft-server-proxy-docker-compose/compare/v1.4.11...v1.4.12
 [1.4.11]: https://github.com/heyvaldemar/minecraft-server-proxy-docker-compose/compare/v1.4.10...v1.4.11
 [1.4.10]: https://github.com/heyvaldemar/minecraft-server-proxy-docker-compose/compare/v1.4.9...v1.4.10
